@@ -1,0 +1,4 @@
+Sequence_ID,Length_aa,MW_kDa,pI,Instability_Index,GRAVY,Cysteines,Deamidation_Sites,Aggregation_Patches,QC_Status
+sp|P01308|INS_HUMAN,110,11.98,5.22,40.33,0.19,6,0,0,REVIEW
+sp|P68871|HBB_HUMAN,147,16.0,6.74,6.16,0.01,2,0,0,PASS
+sp|CUSTOM|PETase_variant,312,32.53,9.36,40.04,-0.21,4,7,0,REVIEW
